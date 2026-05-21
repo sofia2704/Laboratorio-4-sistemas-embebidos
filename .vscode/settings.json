@@ -1,0 +1,14 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\juane\\Desktop\\Ingenieria Biomedica\\Septimo Semestre\\Sistemas Embebidos\\ESP32\\Laboratorio 4\\build"
+  ],
+  "idf.customExtraVars": {},
+  "idf.flashType": "UART",
+  "idf.portWin": "COM10",
+  "idf.currentSetup": "C:\\esp\\v5.4.4\\esp-idf"
+}
